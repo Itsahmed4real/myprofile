@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>أحمد صلاح القاسم | محفظة أعمال</title>
+  <meta name="description" content="محفظة أعمال أحمد صلاح القاسم في الذكاء الاصطناعي والتسويق الرقمي: هندسة الأوامر، توليد الصور، الفيديو، والهوية البصرية.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- شريط التنقل -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" data-i18n="name"></a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#about" data-i18n="nav_about"></a>
+        <a href="#work" data-i18n="nav_work"></a>
+        <a href="#skills" data-i18n="nav_skills"></a>
+        <a href="#contact" data-i18n="nav_contact"></a>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language"></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. القسم الافتتاحي -->
+    <section class="hero">
+      <div class="wrap hero__text">
+        <p class="eyebrow reveal" data-i18n="course"></p>
+        <h1 class="hero__name reveal" data-i18n="name"></h1>
+        <p class="hero__title reveal" data-i18n="title"></p>
+        <p class="hero__tag reveal" data-i18n="tagline"></p>
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary" href="#work" data-i18n="cta_work"></a>
+          <a class="btn btn--link" href="#contact"><span data-i18n="cta_contact"></span> <span class="arrow">›</span></a>
+        </div>
+      </div>
+      <div class="hero__media reveal reveal--scale">
+        <video id="heroVideo" muted loop playsinline preload="metadata"></video>
+      </div>
+    </section>
+
+    <!-- 2. نبذة عني -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <p class="eyebrow reveal" data-i18n="about_eyebrow"></p>
+        <p class="about__lead reveal" data-i18n="about"></p>
+        <div class="stats reveal" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- عمل بارز بعرض كامل -->
+    <section class="feature reveal" id="feature" tabindex="0" role="button"></section>
+
+    <!-- 3. الأعمال -->
+    <section class="work" id="work">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="work_title"></h2>
+        <p class="section-sub reveal" data-i18n="work_sub"></p>
+        <div class="filters reveal" id="filters" role="tablist"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. المهارات والخدمات -->
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <h2 class="section-title reveal" data-i18n="skills_title"></h2>
+        <p class="section-sub reveal" data-i18n="skills_sub"></p>
+        <div class="skills__grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. التواصل -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2 class="contact__title reveal" data-i18n="contact_title"></h2>
+        <p class="section-sub reveal" data-i18n="contact_sub"></p>
+        <div class="contact__links reveal" id="contactLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year"></span> <span data-i18n="name"></span></span>
+      <span data-i18n="footer_note"></span>
+    </div>
+  </footer>
+
+  <!-- العرض التفصيلي -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <article class="modal__sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <div class="modal__bar">
+        <button class="icon-btn" data-close type="button" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <div class="modal__nav">
+          <button class="icon-btn" id="mPrev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="icon-btn" id="mNext" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="modal__body" id="mBody"></div>
+    </article>
+  </div>
+
+  <!-- عارض الصور بحجم كامل -->
+  <div class="lightbox" id="lightbox" aria-hidden="true"><img alt=""></div>
+
+  <script src="data/works.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
